@@ -123,7 +123,7 @@ async def async_setup_entry(hass: HomeAssistant, entry: DysonConfigEntry) -> boo
 
     entry.runtime_data = DysonRuntimeData(coordinator=coordinator, client=client)
     _register_services(hass)
-    await hass.config_entries.async_forward_entry_set_ups(entry, PLATFORMS)
+    await hass.config_entries.async_forward_entry_setups(entry, PLATFORMS)
     return True
 
 
