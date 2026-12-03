@@ -1,6 +1,6 @@
 [project]
 name = "ha-dyson-ph"
-version = "1.0.0"
+version = "1.0.1"
 description = "Home Assistant custom integration for local MQTT control of Dyson Purifier Humidify+Cool devices"
 requires-python = ">=3.12"
 

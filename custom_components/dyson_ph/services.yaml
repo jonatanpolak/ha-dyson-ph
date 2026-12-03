@@ -33,7 +33,7 @@ send_raw_state:
         text:
     fields:
       name: Fields
-      description: Dictionary of Dyson STATE-SET fields (for example {"fpwr": "ON", "nmod": "ON"}).
+      description: 'Dictionary of Dyson STATE-SET fields (for example {"fpwr": "ON", "nmod": "ON"}).'
       required: true
       example: '{"nmod": "ON"}'
       selector:

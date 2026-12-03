@@ -10,5 +10,5 @@
   "issue_tracker": "https://github.com/jonatanpolak/ha-dyson-ph/issues",
   "loggers": ["custom_components.dyson_ph"],
   "requirements": [],
-  "version": "1.0.0"
+  "version": "1.0.1"
 }
