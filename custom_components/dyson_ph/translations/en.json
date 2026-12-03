@@ -1,0 +1,195 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect Dyson Purifier & Humidifier",
+        "description": "Enter the local IP address and MQTT credentials from your Dyson label or MyDyson account.",
+        "data": {
+          "host": "Host IP address",
+          "serial": "Serial number (MQTT username)",
+          "password": "Local MQTT password",
+          "product_type": "Product type prefix (e.g. 358K)",
+          "port": "MQTT port",
+          "name": "Device name"
+        }
+      },
+      "reconfigure": {
+        "title": "Reconfigure Dyson device",
+        "description": "Update network address or local MQTT credentials.",
+        "data": {
+          "host": "Host IP address",
+          "password": "Local MQTT password",
+          "product_type": "Product type prefix",
+          "port": "MQTT port"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to the Dyson local MQTT broker.",
+      "invalid_auth": "Invalid serial number or local MQTT password.",
+      "invalid_input": "Invalid configuration value.",
+      "unknown": "Unexpected error."
+    },
+    "abort": {
+      "already_configured": "Device is already configured.",
+      "unique_id_mismatch": "Serial number does not match the existing device."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Dyson options",
+        "data": {
+          "scan_interval": "Polling interval (seconds)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "fan": {
+      "purifier": {
+        "state_attributes": {
+          "preset_mode": {
+            "state": {
+              "auto": "Auto",
+              "manual": "Manual"
+            }
+          }
+        }
+      }
+    },
+    "humidifier": {
+      "humidifier": {
+        "name": "Humidifier"
+      }
+    },
+    "select": {
+      "oscillation_mode": {
+        "name": "Oscillation mode",
+        "state": {
+          "off": "Off",
+          "angle_45": "45°",
+          "angle_90": "90°",
+          "breeze": "Breeze",
+          "custom": "Custom"
+        }
+      },
+      "airflow_direction": {
+        "name": "Airflow direction",
+        "state": {
+          "front": "Front",
+          "diffused": "Diffused"
+        }
+      },
+      "water_hardness": {
+        "name": "Water hardness",
+        "state": {
+          "soft": "Soft",
+          "medium": "Medium",
+          "hard": "Hard"
+        }
+      }
+    },
+    "switch": {
+      "auto_mode": {
+        "name": "Auto mode"
+      },
+      "night_mode": {
+        "name": "Night mode"
+      },
+      "continuous_monitoring": {
+        "name": "Continuous monitoring"
+      },
+      "front_airflow": {
+        "name": "Front airflow"
+      }
+    },
+    "number": {
+      "sleep_timer": {
+        "name": "Sleep timer"
+      }
+    },
+    "button": {
+      "reset_filter": {
+        "name": "Reset HEPA filter life"
+      }
+    },
+    "sensor": {
+      "temperature": {
+        "name": "Temperature"
+      },
+      "humidity": {
+        "name": "Humidity"
+      },
+      "pm25": {
+        "name": "PM2.5"
+      },
+      "pm10": {
+        "name": "PM10"
+      },
+      "voc_index": {
+        "name": "VOC index"
+      },
+      "no2_index": {
+        "name": "NO2 index"
+      },
+      "formaldehyde": {
+        "name": "Formaldehyde (HCHO)"
+      },
+      "air_quality": {
+        "name": "Air quality",
+        "state": {
+          "good": "Good",
+          "fair": "Fair",
+          "poor": "Poor",
+          "very_poor": "Very poor",
+          "unknown": "Unknown"
+        }
+      },
+      "hepa_filter_life": {
+        "name": "HEPA filter life"
+      },
+      "carbon_filter_life": {
+        "name": "Carbon filter life"
+      },
+      "auto_target_humidity": {
+        "name": "Auto target humidity"
+      },
+      "next_deep_clean": {
+        "name": "Next deep clean"
+      },
+      "deep_clean_remaining": {
+        "name": "Deep clean remaining"
+      },
+      "sleep_timer_remaining": {
+        "name": "Sleep timer remaining"
+      },
+      "error_code": {
+        "name": "Error code"
+      },
+      "warning_code": {
+        "name": "Warning code"
+      },
+      "wifi_rssi": {
+        "name": "Wi-Fi signal"
+      }
+    },
+    "binary_sensor": {
+      "fan_running": {
+        "name": "Fan running"
+      },
+      "humidifying": {
+        "name": "Humidifying"
+      },
+      "deep_cleaning": {
+        "name": "Deep cleaning"
+      },
+      "error_active": {
+        "name": "Diagnostic error"
+      },
+      "warning_active": {
+        "name": "Warning"
+      }
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "entity": {
+    "select": {
+      "oscillation_mode": {
+        "default": "mdi:fan-auto"
+      },
+      "airflow_direction": {
+        "default": "mdi:weather-windy"
+      },
+      "water_hardness": {
+        "default": "mdi:water-opacity"
+      }
+    },
+    "switch": {
+      "auto_mode": {
+        "default": "mdi:fan-auto"
+      },
+      "night_mode": {
+        "default": "mdi:weather-night"
+      },
+      "continuous_monitoring": {
+        "default": "mdi:eye-outline"
+      },
+      "front_airflow": {
+        "default": "mdi:air-filter"
+      }
+    },
+    "number": {
+      "sleep_timer": {
+        "default": "mdi:timer-outline"
+      }
+    },
+    "button": {
+      "reset_filter": {
+        "default": "mdi:restart"
+      }
+    },
+    "sensor": {
+      "voc_index": {
+        "default": "mdi:chemical-weapon"
+      },
+      "no2_index": {
+        "default": "mdi:molecule"
+      },
+      "formaldehyde": {
+        "default": "mdi:molecule"
+      },
+      "air_quality": {
+        "default": "mdi:air-purifier"
+      },
+      "hepa_filter_life": {
+        "default": "mdi:air-filter"
+      },
+      "carbon_filter_life": {
+        "default": "mdi:air-filter"
+      },
+      "next_deep_clean": {
+        "default": "mdi:spray-bottle"
+      },
+      "deep_clean_remaining": {
+        "default": "mdi:timer-sand"
+      },
+      "sleep_timer_remaining": {
+        "default": "mdi:timer-outline"
+      },
+      "error_code": {
+        "default": "mdi:alert-circle-outline"
+      },
+      "warning_code": {
+        "default": "mdi:alert-outline"
+      }
+    }
+  }
+}

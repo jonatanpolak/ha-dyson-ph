@@ -1,0 +1,195 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Połącz oczyszczacz i nawilżacz Dyson",
+        "description": "Podaj lokalny adres IP oraz dane lokalnego brokera MQTT urządzenia Dyson.",
+        "data": {
+          "host": "Adres IP urządzenia",
+          "serial": "Numer seryjny (użytkownik MQTT)",
+          "password": "Lokalne hasło MQTT",
+          "product_type": "Prefiks typu produktu (np. 358K)",
+          "port": "Port MQTT",
+          "name": "Nazwa urządzenia"
+        }
+      },
+      "reconfigure": {
+        "title": "Rekonfiguracja urządzenia Dyson",
+        "description": "Zaktualizuj adres IP lub lokalne poświadczenia MQTT.",
+        "data": {
+          "host": "Adres IP urządzenia",
+          "password": "Lokalne hasło MQTT",
+          "product_type": "Prefiks typu produktu",
+          "port": "Port MQTT"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Nie udało się połączyć z lokalnym brokerem MQTT urządzenia Dyson.",
+      "invalid_auth": "Nieprawidłowy numer seryjny lub lokalne hasło MQTT.",
+      "invalid_input": "Nieprawidłowe dane konfiguracyjne.",
+      "unknown": "Nieoczekiwany błąd."
+    },
+    "abort": {
+      "already_configured": "To urządzenie jest już skonfigurowane.",
+      "unique_id_mismatch": "Numer seryjny nie pasuje do istniejącego wpisu."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opcje Dyson",
+        "data": {
+          "scan_interval": "Interwał odpytywania (sekundy)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "fan": {
+      "purifier": {
+        "state_attributes": {
+          "preset_mode": {
+            "state": {
+              "auto": "Automatyczny",
+              "manual": "Ręczny"
+            }
+          }
+        }
+      }
+    },
+    "humidifier": {
+      "humidifier": {
+        "name": "Nawilżacz"
+      }
+    },
+    "select": {
+      "oscillation_mode": {
+        "name": "Tryb oscylacji",
+        "state": {
+          "off": "Wyłączona",
+          "angle_45": "45°",
+          "angle_90": "90°",
+          "breeze": "Bryza",
+          "custom": "Własny"
+        }
+      },
+      "airflow_direction": {
+        "name": "Kierunek nawiewu",
+        "state": {
+          "front": "Przód",
+          "diffused": "Rozproszony"
+        }
+      },
+      "water_hardness": {
+        "name": "Twardość wody",
+        "state": {
+          "soft": "Miękka",
+          "medium": "Średnia",
+          "hard": "Twarda"
+        }
+      }
+    },
+    "switch": {
+      "auto_mode": {
+        "name": "Tryb automatyczny"
+      },
+      "night_mode": {
+        "name": "Tryb nocny"
+      },
+      "continuous_monitoring": {
+        "name": "Ciągły monitoring"
+      },
+      "front_airflow": {
+        "name": "Nawiew przedni"
+      }
+    },
+    "number": {
+      "sleep_timer": {
+        "name": "Wyłącznik czasowy"
+      }
+    },
+    "button": {
+      "reset_filter": {
+        "name": "Resetuj licznik filtra HEPA"
+      }
+    },
+    "sensor": {
+      "temperature": {
+        "name": "Temperatura"
+      },
+      "humidity": {
+        "name": "Wilgotność"
+      },
+      "pm25": {
+        "name": "PM2.5"
+      },
+      "pm10": {
+        "name": "PM10"
+      },
+      "voc_index": {
+        "name": "Indeks VOC"
+      },
+      "no2_index": {
+        "name": "Indeks NO2"
+      },
+      "formaldehyde": {
+        "name": "Formaldehyd (HCHO)"
+      },
+      "air_quality": {
+        "name": "Jakość powietrza",
+        "state": {
+          "good": "Dobra",
+          "fair": "Umiarkowana",
+          "poor": "Słaba",
+          "very_poor": "Bardzo słaba",
+          "unknown": "Nieznana"
+        }
+      },
+      "hepa_filter_life": {
+        "name": "Żywotność filtra HEPA"
+      },
+      "carbon_filter_life": {
+        "name": "Żywotność filtra węglowego"
+      },
+      "auto_target_humidity": {
+        "name": "Docelowa wilgotność (Auto)"
+      },
+      "next_deep_clean": {
+        "name": "Do głębokiego czyszczenia"
+      },
+      "deep_clean_remaining": {
+        "name": "Pozostały czas czyszczenia"
+      },
+      "sleep_timer_remaining": {
+        "name": "Pozostały czas timera"
+      },
+      "error_code": {
+        "name": "Kod błędu"
+      },
+      "warning_code": {
+        "name": "Kod ostrzeżenia"
+      },
+      "wifi_rssi": {
+        "name": "Sygnał Wi-Fi"
+      }
+    },
+    "binary_sensor": {
+      "fan_running": {
+        "name": "Wentylator aktywny"
+      },
+      "humidifying": {
+        "name": "Nawilżanie aktywne"
+      },
+      "deep_cleaning": {
+        "name": "Głębokie czyszczenie"
+      },
+      "error_active": {
+        "name": "Błąd diagnostyczny"
+      },
+      "warning_active": {
+        "name": "Ostrzeżenie"
+      }
+    }
+  }
+}

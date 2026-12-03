@@ -1,0 +1,40 @@
+set_sleep_timer:
+  name: Set sleep timer
+  description: Set the sleep timer duration in minutes (0 disables the timer).
+  fields:
+    entry_id:
+      name: Config entry ID
+      description: Optional config entry ID when multiple Dyson devices are configured.
+      required: false
+      selector:
+        text:
+    minutes:
+      name: Minutes
+      description: Duration in minutes (0 to disable, 1-540 to enable).
+      required: true
+      default: 60
+      selector:
+        number:
+          min: 0
+          max: 540
+          step: 15
+          unit_of_measurement: min
+          mode: box
+
+send_raw_state:
+  name: Send raw state command
+  description: Send raw STATE-SET key/value fields directly to the local Dyson MQTT broker.
+  fields:
+    entry_id:
+      name: Config entry ID
+      description: Optional config entry ID when multiple Dyson devices are configured.
+      required: false
+      selector:
+        text:
+    fields:
+      name: Fields
+      description: Dictionary of Dyson STATE-SET fields (for example {"fpwr": "ON", "nmod": "ON"}).
+      required: true
+      example: '{"nmod": "ON"}'
+      selector:
+        object:
