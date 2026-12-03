@@ -1,6 +1,7 @@
 {
   "domain": "dyson_ph",
   "name": "Dyson Purifier & Humidifier",
+  "categories": ["climate.air_purifiers_humidifiers"],
   "codeowners": ["@jonatanpolak"],
   "config_flow": true,
   "dependencies": [],
@@ -10,5 +11,5 @@
   "issue_tracker": "https://github.com/jonatanpolak/ha-dyson-ph/issues",
   "loggers": ["custom_components.dyson_ph"],
   "requirements": [],
-  "version": "1.0.1"
+  "version": "1.0.2"
 }
